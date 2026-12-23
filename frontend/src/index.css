@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f5f6f8;
+  color: #1a1a1a;
+}
+.app { max-width: 960px; margin: 0 auto; padding: 16px; }
+.header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+select {
+  padding: 8px; border-radius: 6px;
+  border: 1px solid #ccc; font-size: 16px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px; margin-bottom: 16px;
+}
+.card {
+  background: #fff; border-radius: 10px; padding: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.card .label { font-size: 13px; color: #666; }
+.card .value { font-size: 26px; font-weight: 600; }
+.chart {
+  background: #fff; border-radius: 10px; padding: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.error {
+  background: #ffe3e3; color: #c92a2a;
+  padding: 10px; border-radius: 6px; margin-bottom: 12px;
+}
+.badge { padding: 2px 10px; border-radius: 12px; font-size: 13px; }
+.online { background: #d3f9d8; color: #2b8a3e; }
+.offline { background: #ffe3e3; color: #c92a2a; }
